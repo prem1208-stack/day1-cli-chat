@@ -1,6 +1,6 @@
-# Day 1 — CLI Chat
+#  — CLI Chat
 
-Day 1 of a 14-day AI builder sprint. A command-line chatbot that streams responses from Claude, holds multi-turn conversation memory, and tracks token usage and cost.
+AI builder sprint. A command-line chatbot that streams responses from Claude, holds multi-turn conversation memory, and tracks token usage and cost.
 
 ## What it does
 
